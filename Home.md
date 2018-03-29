@@ -17,3 +17,13 @@ Det svåraste idag var att felsöka olika syntax-errors jag inte förstod.
 
 #Vad ska jag göra nästa gång?
 Jag skall göra så att användaren blir välkomnad med dess användarnamn, det vill säga att skapa en unik string för varje användare.
+
+#2018-03-29
+#Vad har jag gjort?
+Jag har lärt mig att hantera sessions och params bättre än förr vilket resulterade i att jag kunde implementera en välkomnande fras vid login. Efteråt fortsatte jag att skapa en knapp för att skapa listor och en sida där man kan se alla listor som tillhör användaren.
+
+#Vad har svårt? / Vad hade jag problem med?
+Det svåraste var att förstå hur params och sessions fungerar, det vill säga när och hur jag kan skicka data mellan get, posts och slim-filer.
+
+#Vad ska jag göra nästa gång?
+Nästa gång vill jag slutföra en sida där användaren kan se alla sina listor och därefter kunna lägga matvaror i dem via ett browsingsystem.
