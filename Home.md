@@ -22,8 +22,18 @@ Jag skall göra så att användaren blir välkomnad med dess användarnamn, det 
 #Vad har jag gjort?
 Jag har lärt mig att hantera sessions och params bättre än förr vilket resulterade i att jag kunde implementera en välkomnande fras vid login. Efteråt fortsatte jag att skapa en knapp för att skapa listor och en sida där man kan se alla listor som tillhör användaren.
 
-#Vad har svårt? / Vad hade jag problem med?
+#Vad var svårt? / Vad hade jag problem med?
 Det svåraste var att förstå hur params och sessions fungerar, det vill säga när och hur jag kan skicka data mellan get, posts och slim-filer.
 
 #Vad ska jag göra nästa gång?
 Nästa gång vill jag slutföra en sida där användaren kan se alla sina listor och därefter kunna lägga matvaror i dem via ett browsingsystem.
+
+#2018-04-12
+#Vad har jag gjort?
+Idag har jag flyttat min kod till githubs repository och commitat koden, och därefter försökt att öppna vagrant och min fil.
+
+#Vad var svårt? / Vad hade jag problem med?
+Allt jag motarbetade var problem under dagens lektion, där vagrant och filen (i vagrant) inte startade, vilket tog hela lektionen. 🐒 
+
+#Vad ska jag göra nästa gång?
+Nästa gång vill jag göra det jag nämnde att jag skulle göra denna lektionen i mitt förra dagboksinlägg. Det vill säga att skapa en sida där den inloggade användaren kan se alla sina matvarolistor och skall även kunna tillägga matvaror i dem via ett browsingsystem. 💯 
