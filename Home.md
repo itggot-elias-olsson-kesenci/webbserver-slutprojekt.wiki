@@ -33,7 +33,17 @@ Nästa gång vill jag slutföra en sida där användaren kan se alla sina listor
 Idag har jag flyttat min kod till githubs repository och commitat koden, och därefter försökt att öppna vagrant och min fil.
 
 #Vad var svårt? / Vad hade jag problem med?
-Allt jag motarbetade var problem under dagens lektion, där vagrant och filen (i vagrant) inte startade, vilket tog hela lektionen. 🐒 
+Allt jag motarbetade var problem under dagens lektion, där vagrant och filen (i vagrant) inte startade, vilket tog hela lektionen. 🐒
 
 #Vad ska jag göra nästa gång?
 Nästa gång vill jag göra det jag nämnde att jag skulle göra denna lektionen i mitt förra dagboksinlägg. Det vill säga att skapa en sida där den inloggade användaren kan se alla sina matvarolistor och skall även kunna tillägga matvaror i dem via ett browsingsystem. 💯 
+
+#2018-04-19
+#Vad har jag gjort?
+Idag har jag lyckats skapa en sida som är unik för usern vilket visar alla listor som är bundna till den inloggade usern. Jag har även lyckats implementera en funktion som låter användaren att lägga till listor bundna till kontot.
+
+#vad var svårt? / Vad hade jag problem med?
+Jag hade problem med olika slarvfel och hur man gör en ruby-loop i slim vilket förlorade mig halva lektionen (i tid), vilket kan innebära att jag kommer att behöva arbeta på annan ort.
+
+#Vad ska jag göra nästa gång?
+Nästa gång skall jag göra en browsing list och en tilläggsfunktion och bli mer eller mindre färdig med ruby och slim, och förhoppninsvis bli redo för att dekorera min kod med css.
