@@ -47,3 +47,13 @@ Jag hade problem med olika slarvfel och hur man gör en ruby-loop i slim vilket 
 
 #Vad ska jag göra nästa gång?
 Nästa gång skall jag göra en browsing list och en tilläggsfunktion och bli mer eller mindre färdig med ruby och slim, och förhoppninsvis bli redo för att dekorera min kod med css.
+
+#2018-04-26
+#Vad har jag gjort?
+Idag har jag skapat en ny page som heter groceries där användaren kan browsea mellan groceries. Jag har även skapat ett nytt table i databsen vilket kommer att användas för att skapa många till många relationer.
+
+#Vad var svårt? / Vad hade jag problem med?
+Idag hade jag endast ett problem vilket var att komma på hur jag skall skapa många till många relationer, vilket jag kommer att göra genom ett nytt table i min databas.
+
+#Vad ska jag göra nästa gång?
+Nästa gång vill jag göra klart mitt arbete genom att slutföra en många till många relation och även göra en funktion som beräknar summan av en listas (innehållet) kostnad. Efter detta lär jag vara färdig. Övrig tid kommer att användas för att förbättra min hemsidas utseende genom .css.
