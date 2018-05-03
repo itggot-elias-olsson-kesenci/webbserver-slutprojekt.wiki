@@ -33,10 +33,10 @@ Nästa gång vill jag slutföra en sida där användaren kan se alla sina listor
 Idag har jag flyttat min kod till githubs repository och commitat koden, och därefter försökt att öppna vagrant och min fil.
 
 #Vad var svårt? / Vad hade jag problem med?
-Allt jag motarbetade var problem under dagens lektion, där vagrant och filen (i vagrant) inte startade, vilket tog hela lektionen. 🐒
+Allt jag motarbetade var problem under dagens lektion, där vagrant och filen (i vagrant) inte startade, vilket tog hela lektionen.
 
 #Vad ska jag göra nästa gång?
-Nästa gång vill jag göra det jag nämnde att jag skulle göra denna lektionen i mitt förra dagboksinlägg. Det vill säga att skapa en sida där den inloggade användaren kan se alla sina matvarolistor och skall även kunna tillägga matvaror i dem via ett browsingsystem. 💯 
+Nästa gång vill jag göra det jag nämnde att jag skulle göra denna lektionen i mitt förra dagboksinlägg. Det vill säga att skapa en sida där den inloggade användaren kan se alla sina matvarolistor och skall även kunna tillägga matvaror i dem via ett browsingsystem.
 
 #2018-04-19
 #Vad har jag gjort?
@@ -66,4 +66,4 @@ Idag har jag slutfört mitt arbete genom att göra klart min många till många 
 Det som inte var så svårt, men som jag ändå hade problem med var små slarvfel som bidragit till en längre arbetsprodecur. Jag visste även inte hur man kunde använda en variabel inom en get/post-länk (ex. get ('lists/:id')). ShareX fungerade inte så som jag önskade (på min enhet) vilket resulterade i att jag behövde installera en annan mjukvara vilket tog längre tid än om ShareX fungerat som önskat.
 
 #Vad ska jag göra nästa gång?
->:)
+🐒
