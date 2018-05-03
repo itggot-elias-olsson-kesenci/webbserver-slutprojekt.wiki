@@ -56,4 +56,14 @@ Idag har jag skapat en ny page som heter groceries där användaren kan browsea 
 Idag hade jag endast ett problem vilket var att komma på hur jag skall skapa många till många relationer, vilket jag kommer att göra genom ett nytt table i min databas.
 
 #Vad ska jag göra nästa gång?
-Nästa gång vill jag göra klart mitt arbete genom att slutföra en många till många relation och även göra en funktion som beräknar summan av en listas (innehållet) kostnad. Efter detta lär jag vara färdig. Övrig tid kommer att användas för att förbättra min hemsidas utseende genom .css.
+Nästa gång vill jag göra klart mitt arbete genom att slutföra en många till många relation. Efter detta lär jag vara färdig. Övrig tid kommer att användas för att förbättra min hemsidas utseende genom .css.
+
+#2018-05-03
+#Vad har jag gjort?
+Idag har jag slutfört mitt arbete genom att göra klart min många till många relation mellan Lists och Groceries. Jag har även fixat så att när användaren vill lägga till något i en lista, så ser inte den användaren andras listor, då det inte var menat att det skulle fungera som det gjorde. Användaren skall endast kunna se hens egna listor.
+
+#Vad var svårt? / Vad hade jag problem med?
+Det som inte var så svårt, men som jag ändå hade problem med var små slarvfel som bidragit till en längre arbetsprodecur. Jag visste även inte hur man kunde använda en variabel inom en get/post-länk (ex. get ('lists/:id')). ShareX fungerade inte så som jag önskade (på min enhet) vilket resulterade i att jag behövde installera en annan mjukvara vilket tog längre tid än om ShareX fungerat som önskat.
+
+#Vad ska jag göra nästa gång?
+>:)
